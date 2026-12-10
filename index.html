@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="Portafolio"
+      content="Portafolio profesional de Desarrollador Java Full Stack Jr. — proyectos, habilidades y contacto."
+    />
+    <title>Gerardo Torres | Dev Java Full Stack Jr.</title>
+    <link rel="icon" href="assets/img/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+
+    <!-- ===================== NAVEGACIÓN ===================== -->
+    <header class="site-header" role="banner">
+      <div class="container header__inner">
+        <a href="#inicio" class="header__logo" aria-label="Ir al inicio">
+          <span class="logo__first">Gerardo</span><span class="logo__last">Torres</span>
+        </a>
+
+        <button
+          class="nav__toggle"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span class="hamburger"></span>
+          <span class="hamburger"></span>
+          <span class="hamburger"></span>
+        </button>
+
+        <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+          <ul class="nav__list" role="list">
+            <li><a class="nav__link" href="#inicio">Inicio</a></li>
+            <li><a class="nav__link" href="#sobre-mi">Sobre mí</a></li>
+            <li><a class="nav__link" href="#habilidades">Habilidades</a></li>
+            <li><a class="nav__link" href="#proyectos">Proyectos</a></li>
+            <li><a class="nav__link" href="#experiencia">Experiencia</a></li>
+            <li><a class="nav__link" href="#formacion">Formación</a></li>
+            <li><a class="nav__link" href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+
+      <!-- ===================== HERO ===================== -->
+      <section id="inicio" class="section hero" aria-labelledby="hero-heading">
+        <div class="container hero__inner">
+          <div class="hero__text">
+            <p class="hero__greeting">Hola, soy</p>
+            <h1 id="hero-heading" class="hero__name">
+              <!-- Reemplaza con tu nombre completo -->
+              Gerardo Torres
+            </h1>
+            <p class="hero__role">
+              Desarrollador <span class="highlight">Java Full Stack Jr.</span>
+            </p>
+            <p class="hero__bio">
+              Construyo aplicaciones web responsivas y funcionales con Java,
+              Spring Boot y tecnologías frontend. Busco integrarme a un equipo
+              donde pueda aportar soluciones centradas en el usuario.
+            </p>
+            <div class="hero__actions">
+              <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+              <a href="#contacto" class="btn btn--outline">Contactar</a>
+            </div>
+          </div>
+
+          <div class="hero__photo">
+            <!--foto de perfil -->
+            <div class="photo-placeholder" aria-label="Foto de perfil">
+              <img src="assets/img/developer.jpg" alt="">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== SOBRE MÍ ===================== -->
+      <section id="sobre-mi" class="section about" aria-labelledby="about-heading">
+        <div class="container">
+          <h2 id="about-heading" class="section__title">
+            Sobre <span class="highlight">mí</span>
+          </h2>
+          <div class="about__grid">
+            <div class="about__text">
+              <p>
+                Soy un Desarrollador Java Full Stack Jr. con formación en
+                desarrollo web y backend mediante Java y Spring Boot. Tengo
+                experiencia desarrollando aplicaciones web responsivas y
+                colaborando en proyectos bajo metodologías ágiles (SCRUM).
+              </p>
+              <p>
+                Me caracterizo por mi adaptabilidad, pensamiento analítico y
+                orientación a la resolución de problemas. Actualmente curso
+                Ingeniería en Ciberseguridad en UVEG, ampliando mi perfil hacia
+                la seguridad de software.
+              </p>
+              <p>
+                Inglés <strong>B1+ Intermedio</strong> | Disponible para trabajo
+                en equipo presencial o remoto.
+              </p>
+              <a
+                href="assets/img/CV.pdf"
+                class="btn btn--primary"
+                download
+                aria-label="Descargar CV en PDF"
+              >
+                Descargar CV
+              </a>
+            </div>
+
+            <aside class="about__stats" aria-label="Datos rápidos">
+              <div class="stat-card">
+                <span class="stat-card__number">2+</span>
+                <span class="stat-card__label">Proyectos completados</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-card__number">3+</span>
+                <span class="stat-card__label">Meses de experiencia profesional</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-card__number">5+</span>
+                <span class="stat-card__label">Cursos y certificaciones</span>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== HABILIDADES ===================== -->
+      <section id="habilidades" class="section skills" aria-labelledby="skills-heading">
+        <div class="container">
+          <h2 id="skills-heading" class="section__title">
+            Habilidades <span class="highlight">técnicas</span>
+          </h2>
+
+          <div class="skills__grid">
+            <!-- Backend -->
+            <div class="skill-group">
+              <h3 class="skill-group__title">Backend</h3>
+              <ul class="skill-list" role="list">
+                <li class="skill-tag">Java 17</li>
+                <li class="skill-tag">Spring Boot</li>
+                <li class="skill-tag">MySQL</li>
+              </ul>
+            </div>
+
+            <!-- Frontend -->
+            <div class="skill-group">
+              <h3 class="skill-group__title">Frontend</h3>
+              <ul class="skill-list" role="list">
+                <li class="skill-tag">HTML5</li>
+                <li class="skill-tag">CSS3</li>
+                <li class="skill-tag">JavaScript ES6</li>
+                <li class="skill-tag">Bootstrap</li>
+              </ul>
+            </div>
+
+            <!-- Herramientas -->
+            <div class="skill-group">
+              <h3 class="skill-group__title">Herramientas</h3>
+              <ul class="skill-list" role="list">
+                <li class="skill-tag">Git</li>
+                <li class="skill-tag">GitHub</li>
+                <li class="skill-tag">IntelliJ IDEA</li>
+                <li class="skill-tag">VS Code</li>
+                <li class="skill-tag">Figma</li>
+              </ul>
+            </div>
+
+            <!-- Metodologías -->
+            <div class="skill-group">
+              <h3 class="skill-group__title">Metodologías</h3>
+              <ul class="skill-list" role="list">
+                <li class="skill-tag">SCRUM</li>
+                <li class="skill-tag">Desarrollo iterativo</li>
+                <li class="skill-tag">Control de versiones</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Habilidades blandas -->
+          <div class="soft-skills">
+            <h3 class="soft-skills__title">Habilidades blandas</h3>
+            <ul class="skill-list skill-list--soft" role="list">
+              <li class="skill-tag skill-tag--soft">Adaptabilidad</li>
+              <li class="skill-tag skill-tag--soft">Trabajo en equipo</li>
+              <li class="skill-tag skill-tag--soft">Pensamiento analítico</li>
+              <li class="skill-tag skill-tag--soft">Comunicación</li>
+              <li class="skill-tag skill-tag--soft">Liderazgo</li>
+              <li class="skill-tag skill-tag--soft">Resolución de problemas</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== PROYECTOS ===================== -->
+      <section id="proyectos" class="section projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <h2 id="projects-heading" class="section__title">
+            Mis <span class="highlight">proyectos</span>
+          </h2>
+
+          <div class="projects__grid">
+
+            <!-- Proyecto 1: Fénix Láser -->
+            <article class="project-card" aria-labelledby="project1-title">
+              <div class="project-card__image">
+                <!-- Screenshot del proyecto -->
+                <div class="img-placeholder" aria-label="Captura de pantalla del proyecto Fénix Láser (pendiente)">
+                  <img src="assets/img/Fenix.png" alt="Pagina Web Fenix Laser">
+                </div>
+              </div>
+              <div class="project-card__body">
+                <span class="project-card__badge">Experiencia profesional</span>
+                <h3 id="project1-title" class="project-card__title">
+                  E-commerce Fénix Láser
+                </h3>
+                <p class="project-card__desc">
+                  <strong>Problema:</strong> Un negocio de corte láser necesitaba
+                  una plataforma web para vender y personalizar sus productos en
+                  línea.
+                </p>
+                <p class="project-card__desc">
+                  <strong>Solución:</strong> Plataforma e-commerce con
+                  personalización de productos en tiempo real, desarrollada en
+                  equipo con Java, Spring Boot, MySQL en el backend y HTML, CSS y
+                  JavaScript en el frontend.
+                </p>
+                <p class="project-card__desc">
+                  <strong>Mi rol:</strong> Desarrollador Jr. Full Stack. Implementé
+                  el backend junto al equipo, construí la interfaz responsiva,
+                  integré carrusel dinámico y navegación entre secciones.
+                  Trabajé bajo SCRUM con control de versiones en GitHub.
+                </p>
+                <ul class="project-card__tech" role="list" aria-label="Tecnologías usadas">
+                  <li>Java</li>
+                  <li>Spring Boot</li>
+                  <li>MySQL</li>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>Git</li>
+                </ul>
+                <div class="project-card__links">
+                  <!--
+                  <a
+                    href="https://github.com/Los-tipados/fenix_laser_mty_frontend"
+                    class="btn btn--sm btn--primary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Ver repositorio de Fénix Láser en GitHub"
+                  >
+                    GitHub
+                  </a>
+                  -->
+                  <!-- Demo temporalmente oculto
+                  <a
+                    href="#"
+                    class="btn btn--sm btn--outline"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Ver demo de Fénix Láser"
+                  >
+                    Demo
+                  </a>
+                  -->
+                </div>
+              </div>
+            </article>
+
+            <!-- Proyecto 2: Hackaton Generation Tenis -->
+            <article class="project-card" aria-labelledby="project2-title">
+              <div class="project-card__image">
+                <!-- Screenshot del proyecto -->
+                <div class="img-placeholder" aria-label="Captura de pantalla del proyecto Generation Tenis (pendiente)">
+                  <img src="assets/img/Hackaton.jpg" alt="Pagina web Hackaton">
+                </div>
+              </div>
+              <div class="project-card__body">
+                <span class="project-card__badge project-card__badge--red">Hackathon</span>
+                <h3 id="project2-title" class="project-card__title">
+                  Generation Tenis — Hackathon
+                </h3>
+                <p class="project-card__desc">
+                  <strong>Problema:</strong> Desarrollar una solución e-commerce
+                  funcional en un solo día dentro de un entorno de hackathon.
+                </p>
+                <p class="project-card__desc">
+                  <strong>Solución:</strong> Landing page de e-commerce con
+                  carrusel de promociones, contador dinámico de carrito y barra de
+                  navegación intuitiva. Maquetación responsiva para múltiples
+                  dispositivos.
+                </p>
+                <p class="project-card__desc">
+                  <strong>Mi rol:</strong> Desarrollador Frontend. Construí la
+                  interfaz, implementé el contador dinámico de carrito y el
+                  carrusel de promociones.
+                </p>
+                <ul class="project-card__tech" role="list" aria-label="Tecnologías usadas">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>Bootstrap</li>
+                </ul>
+                <div class="project-card__links">
+                  <!--
+                  <a
+                    href="#"
+                    class="btn btn--sm btn--primary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Ver repositorio de Generation Tenis en GitHub"
+                  >
+                    GitHub
+                  </a>
+                  -->
+                  <!-- Demo temporalmente oculto 
+                  <a
+                    href="#"
+                    class="btn btn--sm btn--outline"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Ver demo de Generation Tenis"
+                  >
+                    Demo
+                  </a>
+                  -->
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== EXPERIENCIA ===================== -->
+      <section id="experiencia" class="section experience" aria-labelledby="exp-heading">
+        <div class="container">
+          <h2 id="exp-heading" class="section__title">
+            Experiencia <span class="highlight">laboral</span>
+          </h2>
+
+          <ol class="timeline" role="list">
+
+            <li class="timeline__item">
+              <div class="timeline__marker" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <span class="timeline__date">Nov 2025 — Feb 2026</span>
+                <h3 class="timeline__role">Desarrollador Jr. Full Stack Java</h3>
+                <span class="timeline__company">Fénix Láser</span>
+                <ul class="timeline__duties">
+                  <li>Plataforma e-commerce con personalización de productos en tiempo real.</li>
+                  <li>Backend con Java, Spring Boot y MySQL para gestión de datos y lógica del sistema.</li>
+                  <li>Frontend responsivo con HTML, CSS y JavaScript, incluyendo carrusel dinámico.</li>
+                  <li>Control de versiones con Git y GitHub en equipo bajo metodología SCRUM.</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="timeline__item">
+              <div class="timeline__marker" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <span class="timeline__date">Mar 2023 — May 2024</span>
+                <h3 class="timeline__role">Cajero</h3>
+                <span class="timeline__company">Movistar</span>
+                <ul class="timeline__duties">
+                  <li>Cierre de ventas de equipos alcanzando metas asignadas.</li>
+                  <li>Manejo de caja, corte y entrega de valores.</li>
+                  <li>Propuesta de organización de actividades para aumentar la eficiencia del área.</li>
+                </ul>
+              </div>
+            </li>
+
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===================== FORMACIÓN ===================== -->
+      <section id="formacion" class="section education" aria-labelledby="edu-heading">
+        <div class="container">
+          <h2 id="edu-heading" class="section__title">
+            Formación <span class="highlight">educativa</span>
+          </h2>
+
+          <div class="education__grid">
+
+            <!-- Educación formal -->
+            <div class="edu-column">
+              <h3 class="edu-column__title">Educación</h3>
+              <ul class="edu-list" role="list">
+                <li class="edu-card">
+                  <span class="edu-card__period">Ago 2026 — Presente</span>
+                  <strong class="edu-card__degree">Ingeniería en Ciberseguridad</strong>
+                  <span class="edu-card__institution">UVEG</span>
+                </li>
+                <li class="edu-card">
+                  <span class="edu-card__period">Nov 2025 — Feb 2026</span>
+                  <strong class="edu-card__degree">Bootcamp Desarrollador Java Full Stack Jr.</strong>
+                  <span class="edu-card__institution">Generation México</span>
+                </li>
+                <li class="edu-card">
+                  <span class="edu-card__period">Nov 2019</span>
+                  <strong class="edu-card__degree">Bachillerato — Administración de Recursos Humanos</strong>
+                  <span class="edu-card__institution">Colegio de Bachilleres</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Cursos -->
+            <div class="edu-column">
+              <h3 class="edu-column__title">Cursos y certificaciones</h3>
+              <ul class="edu-list" role="list">
+                <li class="edu-card">
+                  <span class="edu-card__period">Ene 2026</span>
+                  <strong class="edu-card__degree">Propedéutico Inteligencia Artificial</strong>
+                  <span class="edu-card__institution">Tecnológico Nacional de México</span>
+                </li>
+                <li class="edu-card">
+                  <span class="edu-card__period">Dic 2025</span>
+                  <strong class="edu-card__degree">Java II</strong>
+                  <span class="edu-card__institution">Accenture</span>
+                </li>
+                <li class="edu-card">
+                  <span class="edu-card__period">Ene 2026</span>
+                  <strong class="edu-card__degree">Fundamentos de Ingeniería de Software</strong>
+                  <span class="edu-card__institution">Platzi</span>
+                </li>
+                <li class="edu-card">
+                  <span class="edu-card__period">2025</span>
+                  <strong class="edu-card__degree">Introducción a la programación</strong>
+                  <span class="edu-card__institution">Accenture</span>
+                </li>
+                <li class="edu-card">
+                  <span class="edu-card__period">Oct 2025</span>
+                  <strong class="edu-card__degree">Iniciación al desarrollo con IA</strong>
+                  <span class="edu-card__institution">Big School</span>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CONTACTO ===================== -->
+      <section id="contacto" class="section contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <h2 id="contact-heading" class="section__title">
+            <span class="highlight">Contacto</span>
+          </h2>
+          <p class="contact__subtitle">
+            ¿Tienes una oportunidad o proyecto? Escríbeme.
+          </p>
+
+          <div class="contact__grid">
+
+            <!-- Links directos -->
+            <address class="contact__links">
+              <a
+                class="contact-item"
+                aria-label="Enviar correo electrónico"
+              >
+                <span class="contact-item__icon" aria-hidden="true">✉</span>
+                <span class="contact-item__text">gerardo.torres4590@gmail.com</span>
+              </a>
+              <a
+                href="https://github.com/gtorres4590-dev"
+                class="contact-item"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver perfil de GitHub (abre en nueva pestaña)"
+              >
+                <span class="contact-item__icon" aria-hidden="true">⌥</span>
+                <span class="contact-item__text">GitHub</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/gerardo-torresr45"
+                class="contact-item"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver perfil de LinkedIn (abre en nueva pestaña)"
+              >
+                <span class="contact-item__icon" aria-hidden="true">in</span>
+                <span class="contact-item__text">LinkedIn</span>
+              </a>
+            </address>
+
+            <!-- Formulario -->
+            <form
+              class="contact-form"
+              action="#"
+              method="post"
+              aria-label="Formulario de contacto"
+              novalidate
+            >
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Nombre</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Tu nombre"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Correo electrónico</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="tu@correo.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Mensaje</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="form-input form-input--textarea"
+                  placeholder="¿En qué puedo ayudarte?"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full">
+                Enviar mensaje
+              </button>
+            </form>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer__inner">
+        <p class="footer__copy">
+          &copy; 2026 Portafolio Gerardo Torres — Desarrollador Java Full Stack Jr.
+        </p>
+        <nav aria-label="Redes sociales">
+          <ul class="footer__social" role="list">
+            <li>
+              <a
+                href="https://github.com/gtorres4590-dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+              >GitHub</a>
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/gerardo-torresr45"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >LinkedIn</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
